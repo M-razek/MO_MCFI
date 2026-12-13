@@ -1,0 +1,46 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter & Colab scratch
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Large model checkpoints, caches, and >50MB MedMNIST+ high-res archives
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.onnx
+*.h5
+*.joblib
+*.pkl
+*.zip
+*.tar
+*.tar.gz
+*_224.npz
+*_128.npz
+*_64.npz
+MO_MCFI_MedMNIST_Project/
+medmnist_data/
+medmnist_cache/
+checkpoints/
+logits_cache/
+opt_results/
+
+# Secrets & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop.ini
